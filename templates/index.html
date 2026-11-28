@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOEIC Mastery - Luyện Trắc Nghiệm Reading & Listening</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎯</text></svg>">
+</head>
+<body>
+  <!-- TOP APP HEADER -->
+  <header class="app-header">
+    <div class="header-left">
+      <div class="logo">
+        <span class="logo-icon">🎯</span>
+        <div class="logo-text">
+          <span class="logo-title">TOEIC Mastery</span>
+          <span class="logo-sub">Reading & Listening</span>
+        </div>
+      </div>
+
+      <!-- Skill Nav Switcher (Reading vs Listening) -->
+      <div class="skill-nav-group">
+        <button id="btnSkillReading" class="skill-tab active" title="Luyện phần Đọc (Reading)">
+          <span class="icon">📖</span> Reading
+        </button>
+        <button id="btnSkillListening" class="skill-tab" title="Luyện phần Nghe (Listening)">
+          <span class="icon">🎧</span> Listening
+        </button>
+      </div>
+
+      <!-- Section / Part Dropdown -->
+      <div class="unit-dropdown-wrapper">
+        <select id="unitSelect" class="unit-select">
+          <!-- Dynamically filled: Reading Units or Listening Tests/Parts -->
+        </select>
+      </div>
+    </div>
+
+    <!-- Header Center: Mode & Timer -->
+    <div class="header-center">
+      <div class="mode-switch-group">
+        <button id="btnPracticeMode" class="mode-btn active" title="Luyện tập: Biết kết quả & giải thích ngay khi chọn">
+          <span class="icon">💡</span> Luyện tập
+        </button>
+        <button id="btnExamMode" class="mode-btn" title="Thi thử: Bấm nộp bài để tính tổng điểm">
+          <span class="icon">⏱️</span> Thi thử
+        </button>
+      </div>
+
+      <div class="timer-box" id="timerBox">
+        <span class="timer-icon">⏳</span>
+        <span id="timerDisplay">00:00</span>
+      </div>
+    </div>
+
+    <!-- Header Right: Theme & Settings -->
+    <div class="header-right">
+      <button id="btnThemeToggle" class="utility-btn icon-only" title="Giao diện Sáng/Tối">
+        <span id="themeIcon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN CLEAN WORKSPACE (CENTERED, NO SCAN VIEWER) -->
+  <main class="clean-container">
+    
+    <!-- Progress Bar -->
+    <div class="quiz-progress-wrapper">
+      <div class="progress-labels">
+        <div class="progress-left-info">
+          <span id="progressText">Đã làm: 0/45 câu (0%)</span>
+          <span class="part-indicator-badge" id="currentPartBadge">PART 5: INCOMPLETE SENTENCES</span>
+        </div>
+        <span id="scoreBadge" class="score-badge hidden">Điểm: 0/45</span>
+      </div>
+      <div class="progress-track">
+        <div id="progressBar" class="progress-bar-fill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- QUESTION CARD CONTAINER -->
+    <div class="question-card" id="questionCard">
+      
+      <!-- Question Meta Header -->
+      <div class="q-meta-header">
+        <div class="q-tags">
+          <span class="q-part-pill" id="qPartPill">PART 5</span>
+          <span class="q-badge" id="qNumberBadge">Câu 1 / 45</span>
+          <span class="q-unit-tag" id="qUnitTag">Unit 1: Word Forms</span>
+        </div>
+
+        <div class="q-tools">
+          <button id="btnPronounce" class="tool-btn" title="Nghe máy đọc câu hỏi">
+            <span class="icon">🔊</span> Đọc câu
+          </button>
+          <button id="btnBookmark" class="tool-btn" title="Đánh dấu câu này để xem lại sau">
+            <span class="icon" id="flagIcon">⭐</span> Đánh dấu
+          </button>
+        </div>
+      </div>
+
+      <!-- LISTENING PHOTOGRAPH (Shown only for Part 1) -->
+      <div class="listening-photo-box" id="listeningPhotoBox" style="display: none;">
+        <div class="listening-photo-wrap">
+          <img id="listeningPhotoImg" src="" alt="Photographs Part 1" class="listening-img">
+        </div>
+      </div>
+
+      <!-- LISTENING AUDIO PLAYER (Shown for Listening) -->
+      <div class="listening-player-card" id="listeningPlayerCard" style="display: none;">
+        <div class="player-left">
+          <button id="btnAudioPlay" class="audio-main-btn" title="Phát / Dừng (Phím Space)">
+            <span class="player-icon" id="audioPlayIcon">▶️</span>
+            <span id="audioPlayText">Phát Audio</span>
+          </button>
+          <button id="btnAudioReplay" class="audio-circle-btn" title="Nghe lại từ đầu">
+            ↺
+          </button>
+        </div>
+
+        <div class="player-center">
+          <div class="audio-time-wrap">
+            <span id="audioCurrentTime">00:00</span>
+            <div class="audio-scrubber-track" id="audioScrubberTrack">
+              <div class="audio-scrubber-fill" id="audioScrubberFill" style="width: 0%;"></div>
+            </div>
+            <span id="audioDuration">00:00</span>
+          </div>
+        </div>
+
+        <div class="player-right">
+          <span class="speed-label">Tốc độ:</span>
+          <select id="audioSpeedSelect" class="audio-speed-select">
+            <option value="0.8">0.8x</option>
+            <option value="1.0" selected>1.0x</option>
+            <option value="1.2">1.2x</option>
+          </select>
+        </div>
+
+        <!-- Hidden Native Audio Element -->
+        <audio id="nativeAudioPlayer" preload="auto"></audio>
+      </div>
+
+      <!-- Question Sentence / Prompt -->
+      <div class="q-sentence-box" id="qSentenceBox">
+        <p id="qSentence" class="q-sentence">Đang tải câu hỏi...</p>
+      </div>
+
+      <!-- Option Selection Buttons -->
+      <div class="options-container" id="optionsContainer">
+        <button class="option-btn" data-opt="A">
+          <span class="opt-key">A</span>
+          <span class="opt-text" id="optA_text">Lựa chọn A</span>
+          <span class="opt-status-icon"></span>
+        </button>
+        <button class="option-btn" data-opt="B">
+          <span class="opt-key">B</span>
+          <span class="opt-text" id="optB_text">Lựa chọn B</span>
+          <span class="opt-status-icon"></span>
+        </button>
+        <button class="option-btn" data-opt="C">
+          <span class="opt-key">C</span>
+          <span class="opt-text" id="optC_text">Lựa chọn C</span>
+          <span class="opt-status-icon"></span>
+        </button>
+        <button class="option-btn" data-opt="D">
+          <span class="opt-key">D</span>
+          <span class="opt-text" id="optD_text">Lựa chọn D</span>
+          <span class="opt-status-icon"></span>
+        </button>
+      </div>
+
+      <!-- Explanation & Transcript Box -->
+      <div class="explanation-box" id="explanationBox">
+        <div class="exp-header">
+          <span class="exp-title">💡 Giải thích chi tiết & Đáp án</span>
+          <span class="exp-correct-tag" id="expCorrectTag">Đáp án đúng: C</span>
+        </div>
+
+        <!-- Transcript for Listening -->
+        <div class="exp-transcript-wrap" id="expTranscriptWrap" style="display: none;">
+          <span class="exp-subhead">📜 Lời thoại băng nghe (Audio Transcript):</span>
+          <pre class="exp-transcript" id="expTranscriptText"></pre>
+        </div>
+
+        <div class="exp-content" id="expContent">
+          Đang tải giải thích...
+        </div>
+      </div>
+
+      <!-- Question Action Footer -->
+      <div class="q-actions-footer">
+        <div class="nav-btn-group">
+          <button id="btnPrevQ" class="btn-secondary">
+            <span class="icon">⬅️</span> Câu trước
+          </button>
+          <button id="btnNextQ" class="btn-primary">
+            Câu tiếp <span class="icon">➡️</span>
+          </button>
+        </div>
+
+        <div class="final-btn-group">
+          <button id="btnToggleExplanation" class="btn-outline">
+            <span class="icon">🔍</span> <span id="toggleExpText">Hiện giải thích</span>
+          </button>
+          <button id="btnSubmitTest" class="btn-success">
+            <span class="icon">📤</span> Nộp bài & Chấm điểm
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Question Palette / Grid Navigator -->
+    <div class="palette-container" id="paletteContainer">
+      <div class="palette-header">
+        <div class="palette-title">
+          <span>Danh mục câu hỏi</span>
+          <span class="unit-name-sm" id="paletteUnitName">Unit 1</span>
+        </div>
+        <div class="palette-filters">
+          <button class="filter-pill active" data-filter="all">Tất cả</button>
+          <button class="filter-pill" data-filter="unanswered">Chưa làm</button>
+          <button class="filter-pill" data-filter="flagged">Đã đánh dấu</button>
+          <button class="filter-pill" data-filter="wrong" id="filterWrongBtn">Làm sai</button>
+        </div>
+      </div>
+
+      <!-- Grid of numbers 1..N -->
+      <div class="palette-grid" id="paletteGrid">
+        <!-- Dynamically generated buttons -->
+      </div>
+
+      <!-- Legend -->
+      <div class="palette-legend">
+        <span class="legend-item"><span class="legend-dot unanswered"></span> Chưa làm</span>
+        <span class="legend-item"><span class="legend-dot answered"></span> Đã chọn</span>
+        <span class="legend-item"><span class="legend-dot flagged"></span> Cần xem lại</span>
+        <span class="legend-item"><span class="legend-dot correct"></span> Đúng</span>
+        <span class="legend-item"><span class="legend-dot wrong"></span> Sai</span>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- RESULT & SCORE MODAL -->
+  <div class="modal-backdrop" id="scoreModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <span class="modal-emoji" id="scoreEmoji">🏆</span>
+        <h2 id="modalTitle">Kết Quả Bài Làm</h2>
+        <p class="modal-subtitle" id="modalUnitTitle">Unit 1: Word Forms</p>
+      </div>
+
+      <div class="score-hero">
+        <div class="score-circle">
+          <span class="score-number" id="modalScorePct">85%</span>
+          <span class="score-caption" id="modalScoreFraction">38 / 45 câu đúng</span>
+        </div>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-box success">
+          <span class="stat-val" id="statCorrect">38</span>
+          <span class="stat-lbl">Đúng</span>
+        </div>
+        <div class="stat-box danger">
+          <span class="stat-val" id="statWrong">5</span>
+          <span class="stat-lbl">Sai</span>
+        </div>
+        <div class="stat-box muted">
+          <span class="stat-val" id="statSkipped">2</span>
+          <span class="stat-lbl">Chưa làm</span>
+        </div>
+        <div class="stat-box info">
+          <span class="stat-val" id="statTime">18:45</span>
+          <span class="stat-lbl">Thời gian</span>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button id="btnReviewWrong" class="btn-danger-outline">
+          <span class="icon">🔍</span> Làm lại các câu sai
+        </button>
+        <button id="btnReviewAll" class="btn-primary">
+          <span class="icon">👀</span> Xem lại bài làm
+        </button>
+        <button id="btnRetakeUnit" class="btn-secondary">
+          <span class="icon">🔄</span> Làm lại từ đầu
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

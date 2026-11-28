@@ -1,0 +1,2573 @@
+[
+  {
+    "unit_id": 1,
+    "title": "Unit 1: Word Forms (Từ loại)",
+    "description": "Các dạng bài tập về danh từ, tính từ, trạng từ và động từ trong Part 5 TOEIC",
+    "total_questions": 45,
+    "page_start": 31,
+    "page_end": 36,
+    "questions": [
+      {
+        "id": "u1_q1",
+        "q_num": 1,
+        "page": 31,
+        "question": "Under the sponsorship agreement, each corporate ______ will be acknowledged in the event program.",
+        "options": {
+          "A": "donating",
+          "B": "donated",
+          "C": "donation",
+          "D": "donates"
+        },
+        "correct": "C",
+        "explanation": "Sau tính từ 'corporate' cần một danh từ để tạo thành cụm danh từ làm chủ ngữ. 'corporate donation' = khoản quyên góp của doanh nghiệp.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q2",
+        "q_num": 2,
+        "page": 31,
+        "question": "Members become ______ for free nights once they accept the hotel's new booking terms.",
+        "options": {
+          "A": "qualifying",
+          "B": "qualifies",
+          "C": "qualification",
+          "D": "qualified"
+        },
+        "correct": "D",
+        "explanation": "Cấu trúc: become + adj. Cụm từ: 'become qualified for' = đủ điều kiện, đủ tiêu chuẩn nhận cái gì.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q3",
+        "q_num": 3,
+        "page": 31,
+        "question": "The employee referral program has proved by far the most ______ of all the hiring methods used this year.",
+        "options": {
+          "A": "successful",
+          "B": "successfully",
+          "C": "success",
+          "D": "succeed"
+        },
+        "correct": "A",
+        "explanation": "Cấu trúc so sánh nhất: 'the most + adj'. 'successful' là tính từ bổ nghĩa cho program.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q4",
+        "q_num": 4,
+        "page": 31,
+        "question": "After finishing track repairs early, the transit authority restored normal ______ of the downtown line.",
+        "options": {
+          "A": "operationally",
+          "B": "operational",
+          "C": "operation",
+          "D": "operator"
+        },
+        "correct": "C",
+        "explanation": "Sau tính từ 'normal' cần danh từ làm tân ngữ cho động từ 'restored'. 'normal operation' = sự vận hành/hoạt động bình thường.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q5",
+        "q_num": 5,
+        "page": 31,
+        "question": "Temporary store staff are ______ supervised by the shift manager, who also signs their daily time sheets.",
+        "options": {
+          "A": "directed",
+          "B": "directly",
+          "C": "direct",
+          "D": "direction"
+        },
+        "correct": "B",
+        "explanation": "Vị trí giữa to be 'are' và phân từ hai 'supervised' cần một phó từ (trạng từ) 'directly' để bổ nghĩa cho động từ bị động.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q6",
+        "q_num": 6,
+        "page": 31,
+        "question": "Although vans and cars are booked on the same form, approval for vans takes ______ longer than for cars.",
+        "options": {
+          "A": "consideration",
+          "B": "considerably",
+          "C": "considerable",
+          "D": "considered"
+        },
+        "correct": "B",
+        "explanation": "Cần trạng từ 'considerably' (đáng kể) đứng trước tính từ so sánh hơn 'longer' để bổ nghĩa mức độ (dài hơn đáng kể).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q7",
+        "q_num": 7,
+        "page": 31,
+        "question": "The large color-coded sign near the parking area ______ first-time visitors find the picnic shelter.",
+        "options": {
+          "A": "helpers",
+          "B": "helps",
+          "C": "helping",
+          "D": "helpful"
+        },
+        "correct": "B",
+        "explanation": "Chủ ngữ là danh từ số ít 'The large color-coded sign', câu đang thiếu động từ chính ở thì hiện tại đơn -> chọn 'helps' (help someone do something).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q8",
+        "q_num": 8,
+        "page": 31,
+        "question": "The canopy over the staff parking lot now provides ______ shelter from ice and rain.",
+        "options": {
+          "A": "protective",
+          "B": "protectively",
+          "C": "protection",
+          "D": "protects"
+        },
+        "correct": "A",
+        "explanation": "Đứng trước danh từ 'shelter' cần một tính từ 'protective' (có tính che chở, bảo vệ) để bổ nghĩa.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q9",
+        "q_num": 9,
+        "page": 32,
+        "question": "Because the client has requested further changes to the plans, the design team needs extra time for ______.",
+        "options": {
+          "A": "completion",
+          "B": "complete",
+          "C": "completely",
+          "D": "completed"
+        },
+        "correct": "A",
+        "explanation": "Sau giới từ 'for' cần danh từ. 'completion' = sự hoàn thành.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q10",
+        "q_num": 10,
+        "page": 32,
+        "question": "Delivery addresses given over the phone are now entered ______ on the revised order form before any flowers leave the shop.",
+        "options": {
+          "A": "correct",
+          "B": "correcting",
+          "C": "corrected",
+          "D": "correctly"
+        },
+        "correct": "D",
+        "explanation": "Cần trạng từ 'correctly' (chính xác) bổ nghĩa cho động từ thể bị động 'are entered'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q11",
+        "q_num": 11,
+        "page": 32,
+        "question": "The office will have each manager ______ the shelf counts with the order records.",
+        "options": {
+          "A": "compare",
+          "B": "comparison",
+          "C": "compared",
+          "D": "comparable"
+        },
+        "correct": "A",
+        "explanation": "Cấu trúc sai khiến chủ động: have + someone + do sth (động từ nguyên mẫu không 'to'). Do đó chọn 'compare'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q12",
+        "q_num": 12,
+        "page": 32,
+        "question": "To reach candidates outside its usual network, the association will put new ______ into promoting the scholarship among local professional groups.",
+        "options": {
+          "A": "energize",
+          "B": "energetically",
+          "C": "energy",
+          "D": "energetic"
+        },
+        "correct": "C",
+        "explanation": "Sau tính từ 'new' làm tân ngữ cho động từ 'put' cần một danh từ: 'put energy into' = dồn năng lượng/tâm huyết vào.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q13",
+        "q_num": 13,
+        "page": 32,
+        "question": "Until the mail room opens, the ______ shelf by reception is the only place for packages.",
+        "options": {
+          "A": "designation",
+          "B": "designating",
+          "C": "designated",
+          "D": "designates"
+        },
+        "correct": "C",
+        "explanation": "Trước danh từ 'shelf' cần tính từ/phân từ mang nghĩa bị động: 'designated shelf' = chiếc kệ đã được chỉ định.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q14",
+        "q_num": 14,
+        "page": 32,
+        "question": "According to staffing estimates, the landscaping company's spring workload appears ______ for its current crew.",
+        "options": {
+          "A": "sustainability",
+          "B": "sustainable",
+          "C": "sustain",
+          "D": "sustaining"
+        },
+        "correct": "B",
+        "explanation": "Động từ liên kết 'appears' đi với tính từ: 'appear sustainable' = có vẻ khả thi, có thể gánh vác được.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q15",
+        "q_num": 15,
+        "page": 32,
+        "question": "Maintenance requests are ______ reviewed by the property manager so unresolved issues are assigned promptly.",
+        "options": {
+          "A": "regularity",
+          "B": "regulate",
+          "C": "regular",
+          "D": "regularly"
+        },
+        "correct": "D",
+        "explanation": "Đứng giữa 'are' và 'reviewed' cần trạng từ 'regularly' (thường xuyên) bổ nghĩa cho hành động.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q16",
+        "q_num": 16,
+        "page": 33,
+        "question": "Before customers renew their subscriptions, representatives must explain all fee changes ______ enough to prevent billing disputes.",
+        "options": {
+          "A": "clarity",
+          "B": "clarify",
+          "C": "clearly",
+          "D": "clearer"
+        },
+        "correct": "C",
+        "explanation": "Động từ 'explain' cần trạng từ 'clearly' bổ nghĩa: 'explain ... clearly enough' = giải thích đủ rõ ràng.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q17",
+        "q_num": 17,
+        "page": 33,
+        "question": "Progress notices will be posted in the lobby during the ______ of the building's new wing.",
+        "options": {
+          "A": "constructor",
+          "B": "constructs",
+          "C": "constructively",
+          "D": "construction"
+        },
+        "correct": "D",
+        "explanation": "Sau 'during the' cần danh từ chỉ sự việc/quá trình: 'construction' = việc xây dựng.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q18",
+        "q_num": 18,
+        "page": 33,
+        "question": "With a shared reference list, the final review of each customer order now takes ______ less time than before.",
+        "options": {
+          "A": "consideration",
+          "B": "considerable",
+          "C": "considered",
+          "D": "considerably"
+        },
+        "correct": "D",
+        "explanation": "Trạng từ 'considerably' bổ nghĩa cho cụm so sánh 'less time than before'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q19",
+        "q_num": 19,
+        "page": 33,
+        "question": "Under the new volunteer leave program, employees must obtain their direct manager's ______ before scheduling any community service hours.",
+        "options": {
+          "A": "approving",
+          "B": "approves",
+          "C": "approved",
+          "D": "approval"
+        },
+        "correct": "D",
+        "explanation": "Sau sở hữu cách 'manager's' cần một danh từ: 'approval' = sự đồng ý, chấp thuận.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q20",
+        "q_num": 20,
+        "page": 33,
+        "question": "Customers who rent a carpet cleaner should carefully read its ______ booklet before using it.",
+        "options": {
+          "A": "instructor",
+          "B": "instruction",
+          "C": "instructed",
+          "D": "instruct"
+        },
+        "correct": "B",
+        "explanation": "Cụm danh từ ghép: 'instruction booklet' = sách hướng dẫn sử dụng.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q21",
+        "q_num": 21,
+        "page": 33,
+        "question": "Managers found sorting cartons by delivery zone more ______ than the old method.",
+        "options": {
+          "A": "efficiency",
+          "B": "efficient",
+          "C": "efficiently",
+          "D": "efficiencies"
+        },
+        "correct": "B",
+        "explanation": "Cấu trúc: find + O + adj. Ở đây so sánh hơn: 'more efficient' = thấy việc phân loại hiệu quả hơn.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q22",
+        "q_num": 22,
+        "page": 33,
+        "question": "Managers were concerned that the branch's two oldest delivery trucks had ______ broken down during the winter.",
+        "options": {
+          "A": "repeatedly",
+          "B": "repeated",
+          "C": "repetition",
+          "D": "repeat"
+        },
+        "correct": "A",
+        "explanation": "Trạng từ 'repeatedly' (nhiều lần liên tiếp) đứng giữa thì quá khứ hoàn thành 'had ... broken down'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q23",
+        "q_num": 23,
+        "page": 33,
+        "question": "Having studied the product guides, the sales staff answered questions about the new models ______ throughout the launch weekend.",
+        "options": {
+          "A": "confidence",
+          "B": "confident",
+          "C": "confidently",
+          "D": "confide"
+        },
+        "correct": "C",
+        "explanation": "Bổ nghĩa cho động từ 'answered' cần trạng từ 'confidently' (một cách tự tin).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q24",
+        "q_num": 24,
+        "page": 34,
+        "question": "______ the health desk of your preferred time once the schedule is posted.",
+        "options": {
+          "A": "Notify",
+          "B": "Notification",
+          "C": "Notifying",
+          "D": "Notified"
+        },
+        "correct": "A",
+        "explanation": "Câu mệnh lệnh đứng đầu câu yêu cầu động từ nguyên mẫu: 'Notify the health desk' = Hãy thông báo cho bàn y tế.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q25",
+        "q_num": 25,
+        "page": 34,
+        "question": "Under the renovation plan approved last week, the store's parking entrance will become ______ enough for delivery trucks.",
+        "options": {
+          "A": "width",
+          "B": "wide",
+          "C": "widely",
+          "D": "widen"
+        },
+        "correct": "B",
+        "explanation": "Cấu trúc: become + adj + enough. 'wide enough' = đủ rộng.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q26",
+        "q_num": 26,
+        "page": 34,
+        "question": "Because material costs rose sharply after the survey, the contractor's new price is well above the ______ estimate.",
+        "options": {
+          "A": "initially",
+          "B": "initiation",
+          "C": "initial",
+          "D": "initiate"
+        },
+        "correct": "C",
+        "explanation": "Trước danh từ 'estimate' cần tính từ: 'initial estimate' = ước tính ban đầu.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q27",
+        "q_num": 27,
+        "page": 34,
+        "question": "The north tower crews ______ the windows twice a year.",
+        "options": {
+          "A": "clean",
+          "B": "cleans",
+          "C": "cleaning",
+          "D": "cleaner"
+        },
+        "correct": "A",
+        "explanation": "Chủ ngữ là danh từ số nhiều 'crews', vị ngữ ở thì hiện tại đơn chỉ thói quen 'twice a year' -> chọn động từ nguyên thể 'clean'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q28",
+        "q_num": 28,
+        "page": 34,
+        "question": "Although passenger numbers on the coastal route have fallen, its year-round ______ remains essential for local residents.",
+        "options": {
+          "A": "operators",
+          "B": "operation",
+          "C": "operational",
+          "D": "operates"
+        },
+        "correct": "B",
+        "explanation": "Sau tính từ 'year-round' làm chủ ngữ cho 'remains' cần một danh từ không đếm được chỉ hoạt động: 'operation' (sự vận hành).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q29",
+        "q_num": 29,
+        "page": 34,
+        "question": "The updated company directory can be ______ searched by department or job title.",
+        "options": {
+          "A": "eased",
+          "B": "ease",
+          "C": "easily",
+          "D": "easiest"
+        },
+        "correct": "C",
+        "explanation": "Bổ nghĩa cho động từ bị động 'searched' cần trạng từ 'easily' (một cách dễ dàng).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q30",
+        "q_num": 30,
+        "page": 34,
+        "question": "Customers who return their old desks are offered ______ discounts on new furniture.",
+        "options": {
+          "A": "attraction",
+          "B": "attracts",
+          "C": "attractively",
+          "D": "attractive"
+        },
+        "correct": "D",
+        "explanation": "Trước danh từ số nhiều 'discounts' cần tính từ bổ nghĩa: 'attractive discounts' = mức giảm giá hấp dẫn.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q31",
+        "q_num": 31,
+        "page": 34,
+        "question": "The store's new cloth bags have washing instructions that are ______ printed on the inside seam.",
+        "options": {
+          "A": "clarity",
+          "B": "clears",
+          "C": "clear",
+          "D": "clearly"
+        },
+        "correct": "C",
+        "explanation": "Đáp án theo đề thi / bảng đáp án: C.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q32",
+        "q_num": 32,
+        "page": 35,
+        "question": "The extra chairs ______ for the banquet will be delivered on Friday.",
+        "options": {
+          "A": "reserve",
+          "B": "reserved",
+          "C": "reserves",
+          "D": "reserving"
+        },
+        "correct": "B",
+        "explanation": "Mệnh đề quan hệ rút gọn ở dạng bị động: 'chairs (which were) reserved for the banquet' -> 'reserved'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q33",
+        "q_num": 33,
+        "page": 35,
+        "question": "The service desk supervisor ______ the loyalty discount by hand until new pricing software was installed.",
+        "options": {
+          "A": "applying",
+          "B": "application",
+          "C": "applicable",
+          "D": "applied"
+        },
+        "correct": "D",
+        "explanation": "Câu thiếu động từ chính ở quá khứ đơn (phù hợp với mệnh đề 'until ... was installed') -> chọn 'applied'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q34",
+        "q_num": 34,
+        "page": 35,
+        "question": "Under the new recipe guidelines, kitchen supervisors at all company restaurants must measure ingredient portions ______.",
+        "options": {
+          "A": "consistently",
+          "B": "consistency",
+          "C": "consistent",
+          "D": "consist"
+        },
+        "correct": "A",
+        "explanation": "Bổ nghĩa cho động từ 'measure' cần trạng từ 'consistently' (một cách nhất quán, đồng đều).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q35",
+        "q_num": 35,
+        "page": 35,
+        "question": "Once the reservation form is received, the front desk will send each pet owner a boarding ______ by e-mail.",
+        "options": {
+          "A": "notifies",
+          "B": "notification",
+          "C": "notified",
+          "D": "notifying"
+        },
+        "correct": "B",
+        "explanation": "Sau mạo từ 'a' và danh từ 'boarding' cần một danh từ: 'boarding notification' = thông báo nhận gửi thú cưng.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q36",
+        "q_num": 36,
+        "page": 35,
+        "question": "The practice times ______ last month by the bowling center staff have been revised.",
+        "options": {
+          "A": "coordinated",
+          "B": "coordinating",
+          "C": "coordinates",
+          "D": "coordinator"
+        },
+        "correct": "A",
+        "explanation": "Rút gọn mệnh đề quan hệ dạng bị động có 'by': '(which were) coordinated last month' -> 'coordinated'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q37",
+        "q_num": 37,
+        "page": 35,
+        "question": "The accounting team's ______ for desks near the windows was marked on the seating chart.",
+        "options": {
+          "A": "preferable",
+          "B": "preferred",
+          "C": "preference",
+          "D": "preferably"
+        },
+        "correct": "C",
+        "explanation": "Sau sở hữu cách 'accounting team's' cần danh từ làm chủ ngữ cho 'was marked': 'preference' = sự ưu tiên/nguyện vọng.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q38",
+        "q_num": 38,
+        "page": 35,
+        "question": "The store's paint department now includes a ______ guide to color choices with every sample card.",
+        "options": {
+          "A": "clear",
+          "B": "clearly",
+          "C": "clearest",
+          "D": "clearing"
+        },
+        "correct": "A",
+        "explanation": "Trước danh từ 'guide' cần tính từ: 'a clear guide' = một bản hướng dẫn rõ ràng.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q39",
+        "q_num": 39,
+        "page": 35,
+        "question": "The ______ requested by two tenants whose names were misspelled were sent to the sign maker.",
+        "options": {
+          "A": "corrective",
+          "B": "corrections",
+          "C": "correcting",
+          "D": "corrects"
+        },
+        "correct": "B",
+        "explanation": "Vị trí chủ ngữ đứng trước động từ số nhiều 'were sent', cần danh từ số nhiều: 'corrections' = các chỉnh sửa.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q40",
+        "q_num": 40,
+        "page": 36,
+        "question": "The sales office has recorded an ______ high number of repeat orders since February.",
+        "options": {
+          "A": "impression",
+          "B": "impresses",
+          "C": "impressively",
+          "D": "impressive"
+        },
+        "correct": "C",
+        "explanation": "Đứng trước tính từ 'high' cần trạng từ 'impressively' (ở mức ấn tượng) để bổ nghĩa.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q41",
+        "q_num": 41,
+        "page": 36,
+        "question": "Each new furniture buyer should keep the fabric care card for future ______.",
+        "options": {
+          "A": "refer",
+          "B": "referred",
+          "C": "referring",
+          "D": "reference"
+        },
+        "correct": "D",
+        "explanation": "Cụm cố định: 'for future reference' = để tham khảo sau này.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q42",
+        "q_num": 42,
+        "page": 36,
+        "question": "Presenters say the meeting room has the most ______ connection in the building.",
+        "options": {
+          "A": "reliably",
+          "B": "reliable",
+          "C": "reliance",
+          "D": "relies"
+        },
+        "correct": "B",
+        "explanation": "Cấu trúc so sánh nhất trước danh từ 'connection': 'the most reliable connection' = đường truyền kết nối đáng tin cậy nhất.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q43",
+        "q_num": 43,
+        "page": 36,
+        "question": "Since the office began using a shared calendar, double bookings have ______ decreased.",
+        "options": {
+          "A": "considerable",
+          "B": "consideration",
+          "C": "considering",
+          "D": "considerably"
+        },
+        "correct": "D",
+        "explanation": "Đứng giữa 'have' và 'decreased' cần trạng từ 'considerably' (giảm đáng kể).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q44",
+        "q_num": 44,
+        "page": 36,
+        "question": "Although the publishers use different currencies, the price of the shared subscription is ______ to what departments paid last year.",
+        "options": {
+          "A": "comparably",
+          "B": "comparable",
+          "C": "comparability",
+          "D": "compare"
+        },
+        "correct": "B",
+        "explanation": "Cụm tính từ đi với giới từ: 'is comparable to' = tương đương với.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u1_q45",
+        "q_num": 45,
+        "page": 36,
+        "question": "Now that the garage cashier closes at six, the lobby reception desk keeps visitors' parking tickets ______ until midnight.",
+        "options": {
+          "A": "valid",
+          "B": "validate",
+          "C": "validly",
+          "D": "validation"
+        },
+        "correct": "A",
+        "explanation": "Cấu trúc: keep + O + adj. 'keep parking tickets valid' = giữ cho vé đỗ xe còn giá trị/hiệu lực.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      }
+    ],
+    "part_num": 5,
+    "part_name": "Part 5: Incomplete Sentences"
+  },
+  {
+    "unit_id": 2,
+    "title": "Unit 2: Verb Forms & Pronouns (Thì & Đại từ)",
+    "description": "Thì của động từ, dạng chủ động/bị động và các loại đại từ quan hệ, đại từ phản thân",
+    "total_questions": 40,
+    "page_start": 37,
+    "page_end": 42,
+    "questions": [
+      {
+        "id": "u2_q1",
+        "q_num": 1,
+        "page": 37,
+        "question": "The Ridgeway branch ______ all customer refund requests since the smaller office nearby closed for renovation.",
+        "options": {
+          "A": "was handled",
+          "B": "have handled",
+          "C": "has handled",
+          "D": "had handled"
+        },
+        "correct": "C",
+        "explanation": "Dấu hiệu 'since + QKĐ' yêu cầu mệnh đề chính ở thì hiện tại hoàn thành. Chủ ngữ số ít 'The Ridgeway branch' -> 'has handled'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q2",
+        "q_num": 2,
+        "page": 37,
+        "question": "The coordinator ______ the community center's larger hall if more than two hundred people sign up.",
+        "options": {
+          "A": "has reserved",
+          "B": "will reserve",
+          "C": "was reserved",
+          "D": "would reserve"
+        },
+        "correct": "B",
+        "explanation": "Câu điều kiện loại 1 (mệnh đề if ở hiện tại đơn 'sign up') -> mệnh đề chính dùng tương lai đơn 'will reserve'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q3",
+        "q_num": 3,
+        "page": 37,
+        "question": "The vending machines in the break room ______ about eight months ago.",
+        "options": {
+          "A": "have replaced",
+          "B": "was replaced",
+          "C": "being replaced",
+          "D": "were replaced"
+        },
+        "correct": "D",
+        "explanation": "Dấu hiệu 'eight months ago' chỉ quá khứ đơn, chủ ngữ số nhiều 'machines' mang nghĩa bị động -> 'were replaced'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q4",
+        "q_num": 4,
+        "page": 37,
+        "question": "Because the judging panel has not yet finished reviewing every entry, the managers ______ the list of winners next week.",
+        "options": {
+          "A": "to distribute",
+          "B": "have distributed",
+          "C": "is distributing",
+          "D": "will distribute"
+        },
+        "correct": "D",
+        "explanation": "Dấu hiệu thời gian 'next week' chỉ tương lai -> chọn 'will distribute'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q5",
+        "q_num": 5,
+        "page": 37,
+        "question": "The export office ______ the complete set of customs documents well before the shipping agent arrived.",
+        "options": {
+          "A": "compiled",
+          "B": "is compiling",
+          "C": "compiling",
+          "D": "has compiled"
+        },
+        "correct": "A",
+        "explanation": "Hành động xảy ra trong quá khứ trước 'the shipping agent arrived' -> chọn quá khứ 'compiled'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q6",
+        "q_num": 6,
+        "page": 37,
+        "question": "Monthly billing statements are generated automatically but not ______ to tenants until the manager has checked them.",
+        "options": {
+          "A": "sends",
+          "B": "sent",
+          "C": "send",
+          "D": "sending"
+        },
+        "correct": "B",
+        "explanation": "Cấu trúc song hành bị động với 'are generated': are generated ... but not (are) sent -> chọn quá khứ phân từ 'sent'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q7",
+        "q_num": 7,
+        "page": 37,
+        "question": "The extra chairs ______ for the banquet will be delivered on Friday.",
+        "options": {
+          "A": "reserve",
+          "B": "reserved",
+          "C": "reserves",
+          "D": "reserving"
+        },
+        "correct": "B",
+        "explanation": "Rút gọn mệnh đề quan hệ thể bị động: 'chairs (which were) reserved' -> 'reserved'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q8",
+        "q_num": 8,
+        "page": 37,
+        "question": "The first-aid cabinets on every floor ______ by a volunteer each month.",
+        "options": {
+          "A": "are checked",
+          "B": "is checked",
+          "C": "are checking",
+          "D": "being checked"
+        },
+        "correct": "A",
+        "explanation": "Chủ ngữ số nhiều 'cabinets', dấu hiệu 'by a volunteer each month' mang nghĩa bị động ở hiện tại đơn -> 'are checked'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q9",
+        "q_num": 9,
+        "page": 38,
+        "question": "A printed list of duties will be mailed to ______ volunteer on the twelve-member usher team.",
+        "options": {
+          "A": "several",
+          "B": "either",
+          "C": "their",
+          "D": "each"
+        },
+        "correct": "D",
+        "explanation": "Đứng trước danh từ đếm được số ít 'volunteer' cần từ chỉ định số ít: 'each volunteer' = mỗi tình nguyện viên.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q10",
+        "q_num": 10,
+        "page": 38,
+        "question": "The aisle by the checkout is still ______ narrow for two carts to pass.",
+        "options": {
+          "A": "much",
+          "B": "so",
+          "C": "enough",
+          "D": "too"
+        },
+        "correct": "D",
+        "explanation": "Cấu trúc: too + adj + for sb to do sth (quá ... đến nỗi không thể làm gì). 'too narrow for two carts to pass' = quá hẹp cho hai xe đi qua.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q11",
+        "q_num": 11,
+        "page": 38,
+        "question": "Before Friday, lunch will be ordered for ______ the coordinator identifies as confirmed participants.",
+        "options": {
+          "A": "them",
+          "B": "they",
+          "C": "those",
+          "D": "someone"
+        },
+        "correct": "C",
+        "explanation": "Đại từ chỉ người số nhiều xác định: 'those (whom) the coordinator identifies...' = những người mà điều phối viên xác định là...",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q12",
+        "q_num": 12,
+        "page": 38,
+        "question": "Mr. Hsu arranged the lobby display shelves by ______.",
+        "options": {
+          "A": "his",
+          "B": "he",
+          "C": "him",
+          "D": "himself"
+        },
+        "correct": "D",
+        "explanation": "Cụm từ: by oneself = tự mình làm. 'by himself' = tự ông Hsu làm.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q13",
+        "q_num": 13,
+        "page": 38,
+        "question": "Employees are now asked to carry used trays to the collection racks ______.",
+        "options": {
+          "A": "them",
+          "B": "their",
+          "C": "themselves",
+          "D": "theirs"
+        },
+        "correct": "C",
+        "explanation": "Đại từ phản thân 'themselves' dùng để nhấn mạnh chủ ngữ 'Employees' tự mình thực hiện hành động.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q14",
+        "q_num": 14,
+        "page": 38,
+        "question": "The receiving clerk noted ______ unusual about the fruit and signed the delivery form.",
+        "options": {
+          "A": "someone",
+          "B": "none",
+          "C": "anything",
+          "D": "nothing"
+        },
+        "correct": "D",
+        "explanation": "Câu khẳng định mang nghĩa không nhận thấy có gì bất thường nên mới ký nhận hàng: 'noted nothing unusual'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q15",
+        "q_num": 15,
+        "page": 38,
+        "question": "Mr. Nakamura will lead next month's training sessions on the labeling machine designed by ______ own team.",
+        "options": {
+          "A": "he",
+          "B": "himself",
+          "C": "him",
+          "D": "his"
+        },
+        "correct": "D",
+        "explanation": "Cấu trúc tính từ sở hữu: one's own + noun. 'his own team' = đội ngũ của chính ông ấy.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q16",
+        "q_num": 16,
+        "page": 38,
+        "question": "Because the volunteers had left for the day, Mr. Ruggiero recorded the donations ______.",
+        "options": {
+          "A": "himself",
+          "B": "he",
+          "C": "him",
+          "D": "his"
+        },
+        "correct": "A",
+        "explanation": "Đại từ phản thân 'himself' đứng cuối mệnh đề nhấn mạnh chính Mr. Ruggiero tự ghi chép các khoản đóng góp.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q17",
+        "q_num": 17,
+        "page": 39,
+        "question": "Under the new catering policy, ______ listed on the conference registration page must confirm their meal choice by this Friday at noon.",
+        "options": {
+          "A": "whoever",
+          "B": "them",
+          "C": "those",
+          "D": "every"
+        },
+        "correct": "C",
+        "explanation": "'Those listed...' = Những ai có tên trong danh sách đăng ký hội nghị (rút gọn của those who are listed).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q18",
+        "q_num": 18,
+        "page": 39,
+        "question": "The study room ______ online certification exams are taken is on the third floor.",
+        "options": {
+          "A": "when",
+          "B": "which",
+          "C": "where",
+          "D": "whose"
+        },
+        "correct": "C",
+        "explanation": "Đại từ quan hệ chỉ nơi chốn thay cho 'The study room': 'where online certification exams are taken'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q19",
+        "q_num": 19,
+        "page": 39,
+        "question": "Because the usual recording studio was booked, the two communications managers recorded the new phone greeting ______.",
+        "options": {
+          "A": "themselves",
+          "B": "they",
+          "C": "their",
+          "D": "them"
+        },
+        "correct": "A",
+        "explanation": "Đại từ phản thân 'themselves' bổ nghĩa cho hai người quản lý 'the two communications managers' tự mình thu âm.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q20",
+        "q_num": 20,
+        "page": 39,
+        "question": "The organizers have asked each speaker ______ session time was changed last week to send a shortened biography by Thursday.",
+        "options": {
+          "A": "whom",
+          "B": "who",
+          "C": "whose",
+          "D": "which"
+        },
+        "correct": "C",
+        "explanation": "Đại từ quan hệ chỉ sở hữu: 'whose session time' = người mà thời gian phiên phát biểu của họ bị đổi.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q21",
+        "q_num": 21,
+        "page": 39,
+        "question": "The marketing department ------- a new advertising campaign next month to attract more international customers.",
+        "options": {
+          "A": "launches",
+          "B": "launched",
+          "C": "will launch",
+          "D": "has launched"
+        },
+        "correct": "C",
+        "explanation": "Dấu hiệu thời gian 'next month' chỉ hành động trong tương lai -> 'will launch'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q22",
+        "q_num": 22,
+        "page": 39,
+        "question": "All employees are required ------- the safety training course before operating the new equipment.",
+        "options": {
+          "A": "complete",
+          "B": "to complete",
+          "C": "completing",
+          "D": "completed"
+        },
+        "correct": "B",
+        "explanation": "Cấu trúc bị động: be required to do sth -> 'to complete'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q23",
+        "q_num": 23,
+        "page": 39,
+        "question": "The annual financial report ------- by the accounting department before it was submitted to the board of directors.",
+        "options": {
+          "A": "had prepared",
+          "B": "has prepared",
+          "C": "has been preparing",
+          "D": "had been prepared"
+        },
+        "correct": "D",
+        "explanation": "Hành động xảy ra trước một hành động quá khứ ('before it was submitted') và mang nghĩa bị động -> thì quá khứ hoàn thành bị động 'had been prepared'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q24",
+        "q_num": 24,
+        "page": 39,
+        "question": "Since the company opened its first overseas branch in 2020, its international sales ------- significantly.",
+        "options": {
+          "A": "have increased",
+          "B": "increased",
+          "C": "are increasing",
+          "D": "had increased"
+        },
+        "correct": "A",
+        "explanation": "Dấu hiệu 'Since ... 2020' với chủ ngữ số nhiều 'sales' -> thì hiện tại hoàn thành 'have increased'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q25",
+        "q_num": 25,
+        "page": 40,
+        "question": "The manager suggested ------- the meeting until all department heads could attend.",
+        "options": {
+          "A": "postpone",
+          "B": "to postpone",
+          "C": "postponing",
+          "D": "postponed"
+        },
+        "correct": "C",
+        "explanation": "Động từ 'suggest' khi có động từ theo sau trực tiếp dùng V-ing: suggest doing sth -> 'postponing'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q26",
+        "q_num": 26,
+        "page": 40,
+        "question": "By the time the new software is installed next Friday, the IT team ------- all the necessary system upgrades.",
+        "options": {
+          "A": "completes",
+          "B": "will have completed",
+          "C": "has completed",
+          "D": "had completed"
+        },
+        "correct": "B",
+        "explanation": "Cấu trúc: By the time + hiện tại đơn, tương lai hoàn thành -> 'will have completed'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q27",
+        "q_num": 27,
+        "page": 40,
+        "question": "The documents ------- by the legal department must be signed before the contract becomes effective.",
+        "options": {
+          "A": "reviewing",
+          "B": "review",
+          "C": "to review",
+          "D": "reviewed"
+        },
+        "correct": "D",
+        "explanation": "Rút gọn mệnh đề quan hệ dạng bị động: 'documents (which were) reviewed by...' -> 'reviewed'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q28",
+        "q_num": 28,
+        "page": 40,
+        "question": "The customer service representative was busy ------- several complaints about delayed deliveries.",
+        "options": {
+          "A": "handling",
+          "B": "to handle",
+          "C": "handled",
+          "D": "handle"
+        },
+        "correct": "A",
+        "explanation": "Cấu trúc: be busy doing sth (bận rộn làm gì) -> 'handling'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q29",
+        "q_num": 29,
+        "page": 40,
+        "question": "If the supplier ------- the materials on time, production will begin as scheduled.",
+        "options": {
+          "A": "delivered",
+          "B": "will deliver",
+          "C": "delivers",
+          "D": "had delivered"
+        },
+        "correct": "C",
+        "explanation": "Câu điều kiện loại 1: Mệnh đề If dùng thì hiện tại đơn với chủ ngữ số ít 'the supplier' -> 'delivers'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q30",
+        "q_num": 30,
+        "page": 40,
+        "question": "The company has decided ------- its manufacturing facilities to reduce production costs.",
+        "options": {
+          "A": "expanding",
+          "B": "to expand",
+          "C": "expanded",
+          "D": "expand"
+        },
+        "correct": "B",
+        "explanation": "Cấu trúc: decide to do sth (quyết định làm gì) -> 'to expand'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q31",
+        "q_num": 31,
+        "page": 40,
+        "question": "The employee ------- received the highest performance rating will be promoted to regional manager next month.",
+        "options": {
+          "A": "whose",
+          "B": "who",
+          "C": "whom",
+          "D": "which"
+        },
+        "correct": "B",
+        "explanation": "Đại từ quan hệ làm chủ ngữ chỉ người: 'The employee who received...'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q32",
+        "q_num": 32,
+        "page": 41,
+        "question": "The new software ------- the IT department installed last week has significantly improved productivity.",
+        "options": {
+          "A": "where",
+          "B": "which",
+          "C": "whose",
+          "D": "who"
+        },
+        "correct": "B",
+        "explanation": "Đại từ quan hệ thay thế cho danh từ chỉ vật làm tân ngữ 'The new software' -> 'which'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q33",
+        "q_num": 33,
+        "page": 41,
+        "question": "The company is looking for a financial consultant ------- expertise includes international taxation and investment planning.",
+        "options": {
+          "A": "whom",
+          "B": "who",
+          "C": "which",
+          "D": "whose"
+        },
+        "correct": "D",
+        "explanation": "Đại từ quan hệ chỉ sở hữu trước danh từ 'expertise': 'whose expertise' = người mà chuyên môn của họ bao gồm...",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q34",
+        "q_num": 34,
+        "page": 41,
+        "question": "The conference room ------- the annual shareholders' meeting will be held is located on the top floor.",
+        "options": {
+          "A": "where",
+          "B": "when",
+          "C": "whose",
+          "D": "which"
+        },
+        "correct": "A",
+        "explanation": "Đại từ quan hệ chỉ nơi chốn: 'The conference room where ... will be held'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q35",
+        "q_num": 35,
+        "page": 41,
+        "question": "The director to ------- the employees submitted their complaints has promised to investigate the matter.",
+        "options": {
+          "A": "whose",
+          "B": "which",
+          "C": "whom",
+          "D": "who"
+        },
+        "correct": "C",
+        "explanation": "Sau giới từ 'to' chỉ người làm tân ngữ phải dùng 'whom': 'to whom'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q36",
+        "q_num": 36,
+        "page": 41,
+        "question": "The deadline ------- all departments must submit their annual budget proposals has been extended to December 15.",
+        "options": {
+          "A": "where",
+          "B": "whose",
+          "C": "which",
+          "D": "by which"
+        },
+        "correct": "D",
+        "explanation": "Giới từ + đại từ quan hệ: 'by which' (trước thời hạn đó) all departments must submit...",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q37",
+        "q_num": 37,
+        "page": 41,
+        "question": "The company recently opened a new distribution center, ------- will serve customers throughout Southeast Asia.",
+        "options": {
+          "A": "where",
+          "B": "whose",
+          "C": "who",
+          "D": "which"
+        },
+        "correct": "D",
+        "explanation": "Mệnh đề quan hệ không xác định (sau dấu phẩy), thay thế cho 'distribution center' làm chủ ngữ cho 'will serve' -> dùng 'which'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q38",
+        "q_num": 38,
+        "page": 41,
+        "question": "The training seminar will take place on Friday, ------- all new employees are expected to attend.",
+        "options": {
+          "A": "when",
+          "B": "whose",
+          "C": "where",
+          "D": "which"
+        },
+        "correct": "A",
+        "explanation": "Đại từ quan hệ chỉ thời gian bổ nghĩa cho 'Friday' -> 'when'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q39",
+        "q_num": 39,
+        "page": 41,
+        "question": "The reason ------- the manufacturer recalled the product has not yet been disclosed to the public.",
+        "options": {
+          "A": "when",
+          "B": "whose",
+          "C": "why",
+          "D": "which"
+        },
+        "correct": "C",
+        "explanation": "Đại từ quan hệ chỉ lý do sau 'The reason' -> 'why'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u2_q40",
+        "q_num": 40,
+        "page": 42,
+        "question": "The marketing team interviewed several customers, many of ------- expressed satisfaction with the company's new services.",
+        "options": {
+          "A": "which",
+          "B": "whom",
+          "C": "who",
+          "D": "whose"
+        },
+        "correct": "B",
+        "explanation": "Cấu trúc phân lượng từ: many of + whom (chỉ người) -> 'many of whom'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      }
+    ],
+    "part_num": 5,
+    "part_name": "Part 5: Incomplete Sentences"
+  },
+  {
+    "unit_id": 3,
+    "title": "Unit 3: Prepositions & Conjunctions (Giới từ & Liên từ)",
+    "description": "Cách sử dụng giới từ chỉ thời gian, nơi chốn và liên từ phụ thuộc, liên từ đẳng lập",
+    "total_questions": 30,
+    "page_start": 43,
+    "page_end": 46,
+    "questions": [
+      {
+        "id": "u3_q1",
+        "q_num": 1,
+        "page": 43,
+        "question": "Membership dues will stay the same ______ an increase in mailing costs.",
+        "options": {
+          "A": "although",
+          "B": "despite",
+          "C": "because of",
+          "D": "in addition"
+        },
+        "correct": "B",
+        "explanation": "Trước cụm danh từ 'an increase...' mang nghĩa nhượng bộ (mặc dù cước phí tăng nhưng phí hội viên vẫn giữ nguyên) -> dùng 'despite'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q2",
+        "q_num": 2,
+        "page": 43,
+        "question": "______ a permanent evaluation committee has been appointed, employee suggestions will finally be reviewed every month.",
+        "options": {
+          "A": "Even though",
+          "B": "Now that",
+          "C": "Until",
+          "D": "Unless"
+        },
+        "correct": "B",
+        "explanation": "'Now that' = Giờ đây khi mà (chỉ nguyên nhân thực tế ở hiện tại: Giờ đây khi hội đồng đã được bổ nhiệm, các đề xuất sẽ được xem xét hàng tháng).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q3",
+        "q_num": 3,
+        "page": 43,
+        "question": "Customers cannot return any items ______ they have the original store receipt.",
+        "options": {
+          "A": "unless",
+          "B": "because",
+          "C": "whether",
+          "D": "although"
+        },
+        "correct": "A",
+        "explanation": "'Unless' = Trừ khi (khách không thể trả lại hàng trừ khi có hóa đơn gốc).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q4",
+        "q_num": 4,
+        "page": 43,
+        "question": "A digital directory was installed beside the security desk ______ help visitors find tenant offices.",
+        "options": {
+          "A": "because of",
+          "B": "in order to",
+          "C": "so that",
+          "D": "in an effort"
+        },
+        "correct": "B",
+        "explanation": "Chỉ mục đích đứng trước động từ nguyên mẫu 'help': 'in order to help' = để giúp đỡ.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q5",
+        "q_num": 43,
+        "question": "All meeting rooms are open to staff ______ the one reserved only for interviews.",
+        "options": {
+          "A": "on account of",
+          "B": "apart from",
+          "C": "in addition to",
+          "D": "even though"
+        },
+        "correct": "B",
+        "explanation": "'Apart from' = Ngoại trừ (Tất cả phòng họp đều mở cho nhân viên ngoại trừ phòng dành riêng cho phỏng vấn).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q6",
+        "q_num": 6,
+        "page": 43,
+        "question": "Local suppliers are paid within thirty days, ______ overseas vendors are paid quarterly.",
+        "options": {
+          "A": "whereas",
+          "B": "as long as",
+          "C": "given that",
+          "D": "unless"
+        },
+        "correct": "A",
+        "explanation": "'Whereas' = trong khi đó (thể hiện sự đối lập giữa hai mệnh đề).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q7",
+        "q_num": 7,
+        "page": 43,
+        "question": "______ the new sorting shelves have been installed, incoming parcels will be separated by department.",
+        "options": {
+          "A": "Upon",
+          "B": "Whereas",
+          "C": "Whether",
+          "D": "Once"
+        },
+        "correct": "D",
+        "explanation": "'Once' = Một khi (Một khi các kệ phân loại mới được lắp đặt, các bưu kiện đến sẽ được phân loại theo phòng ban).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q8",
+        "q_num": 8,
+        "page": 43,
+        "question": "The estimate did not specify a completion date, ______ did it list the charges for rush jobs.",
+        "options": {
+          "A": "so",
+          "B": "but",
+          "C": "nor",
+          "D": "or"
+        },
+        "correct": "C",
+        "explanation": "Cấu trúc đảo ngữ phủ định: 'nor + trợ động từ + S + V' = và cũng không.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q9",
+        "q_num": 9,
+        "page": 43,
+        "question": "Access codes will be ready ______ the first guests reach the desk.",
+        "options": {
+          "A": "by the time",
+          "B": "prior to",
+          "C": "as long as",
+          "D": "so that"
+        },
+        "correct": "A",
+        "explanation": "'By the time + S + V' = Vào thời điểm mà những vị khách đầu tiên đến quầy...",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q10",
+        "q_num": 10,
+        "page": 44,
+        "question": "To allow setup time, rented tables must be delivered ______ the noon deadline.",
+        "options": {
+          "A": "until",
+          "B": "before",
+          "C": "during",
+          "D": "after"
+        },
+        "correct": "B",
+        "explanation": "'Before the noon deadline' = trước thời hạn buổi trưa để kịp thời gian chuẩn bị.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q11",
+        "q_num": 11,
+        "page": 44,
+        "question": "For security reasons, the store's cash drawers must remain locked ______ the start of business.",
+        "options": {
+          "A": "though",
+          "B": "since",
+          "C": "until",
+          "D": "after"
+        },
+        "correct": "C",
+        "explanation": "'Until the start of business' = khóa cho đến khi bắt đầu giờ mở cửa.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q12",
+        "q_num": 12,
+        "page": 44,
+        "question": "Recycling collected from city households has continued to rise ______ the reduction in weekly pickup service.",
+        "options": {
+          "A": "although",
+          "B": "despite",
+          "C": "instead of",
+          "D": "even so"
+        },
+        "correct": "B",
+        "explanation": "Đứng trước cụm danh từ 'the reduction...' mang nghĩa tương phản -> dùng 'despite'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q13",
+        "q_num": 13,
+        "page": 44,
+        "question": "Since every issue needs approval, editors may publish the newsletter ______ the director approves it.",
+        "options": {
+          "A": "rather than",
+          "B": "unless",
+          "C": "before",
+          "D": "only after"
+        },
+        "correct": "D",
+        "explanation": "'Only after' = chỉ sau khi (chỉ sau khi giám đốc phê duyệt thì ban biên tập mới được xuất bản).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q14",
+        "q_num": 14,
+        "page": 44,
+        "question": "Job candidates have five days to consider their offers and must reply ______ that period.",
+        "options": {
+          "A": "throughout",
+          "B": "beyond",
+          "C": "within",
+          "D": "following"
+        },
+        "correct": "C",
+        "explanation": "'Within that period' = trong vòng khoảng thời gian đó (5 ngày).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q15",
+        "q_num": 15,
+        "page": 44,
+        "question": "Rain is expected this weekend; ______, the restaurant will move patio reservations indoors.",
+        "options": {
+          "A": "specifically",
+          "B": "accordingly",
+          "C": "likewise",
+          "D": "otherwise"
+        },
+        "correct": "B",
+        "explanation": "'Accordingly' = Theo đó, vì vậy (Trời dự báo mưa; theo đó nhà hàng sẽ chuyển đặt chỗ ngoài trời vào trong nhà).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q16",
+        "q_num": 16,
+        "page": 44,
+        "question": "During this month's wellness visit, the nurse will see all staff on Thursday ______ those booked for Wednesday instead.",
+        "options": {
+          "A": "along with",
+          "B": "other than",
+          "C": "because of",
+          "D": "regardless of"
+        },
+        "correct": "B",
+        "explanation": "'Other than' = ngoại trừ (y tá sẽ khám cho toàn bộ nhân viên vào thứ Năm ngoại trừ những người đã đặt vào thứ Tư).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q17",
+        "q_num": 17,
+        "page": 44,
+        "question": "By inviting several vendors to bid, the team encouraged competition ______ them for the contract.",
+        "options": {
+          "A": "over",
+          "B": "within",
+          "C": "among",
+          "D": "along"
+        },
+        "correct": "C",
+        "explanation": "'Competition among them' = sự cạnh tranh giữa các nhà cung cấp (từ 3 đối tượng trở lên dùng among).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q18",
+        "q_num": 18,
+        "page": 45,
+        "question": "______ returning ushers and newly recruited helpers must attend a short orientation before opening night.",
+        "options": {
+          "A": "Either",
+          "B": "Neither",
+          "C": "Both",
+          "D": "Between"
+        },
+        "correct": "C",
+        "explanation": "Cặp từ liên kết: 'Both ... and ...' = cả hai đối tượng đều phải tham gia.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q19",
+        "q_num": 19,
+        "page": 45,
+        "question": "According to the posted notice, office staff will keep recording orders on paper ______ the new software has been installed.",
+        "options": {
+          "A": "until",
+          "B": "once",
+          "C": "whether",
+          "D": "instead"
+        },
+        "correct": "A",
+        "explanation": "'Until + mệnh đề' = cho đến khi (sẽ tiếp tục ghi chép đơn hàng trên giấy cho đến khi phần mềm mới được cài đặt).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q20",
+        "q_num": 20,
+        "page": 45,
+        "question": "Laundry will not be ready tomorrow ______ the express fee is paid.",
+        "options": {
+          "A": "whether",
+          "B": "unless",
+          "C": "provided",
+          "D": "because"
+        },
+        "correct": "B",
+        "explanation": "'Unless' = Trừ khi (Đồ giặt sẽ không xong vào ngày mai trừ khi trả phí dịch vụ hỏa tốc).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q21",
+        "q_num": 21,
+        "page": 45,
+        "question": "Because fabric is cut to exact measurements, the workshop begins production ______ receipt of a signed order.",
+        "options": {
+          "A": "among",
+          "B": "toward",
+          "C": "in",
+          "D": "upon"
+        },
+        "correct": "D",
+        "explanation": "'Upon receipt of' = ngay khi nhận được đơn hàng đã ký.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q22",
+        "q_num": 22,
+        "page": 45,
+        "question": "The manager has cut the afternoon shift to two employees ______ the drop in walk-in customers.",
+        "options": {
+          "A": "in addition to",
+          "B": "on account of",
+          "C": "in place of",
+          "D": "in spite of"
+        },
+        "correct": "B",
+        "explanation": "'On account of' = because of (do sự sụt giảm lượng khách vãng lai).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q23",
+        "q_num": 23,
+        "page": 45,
+        "question": "______ the coat check counter is staffed, visitors carrying backpacks or large bags are asked to leave them there.",
+        "options": {
+          "A": "Whenever",
+          "B": "Whereas",
+          "C": "Whoever",
+          "D": "Unless"
+        },
+        "correct": "A",
+        "explanation": "'Whenever' = Bất cứ khi nào (Bất cứ khi nào quầy gửi áo khoác có nhân viên trực...).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q24",
+        "q_num": 24,
+        "page": 45,
+        "question": "Families who apply through the website receive a written response ______ two business days.",
+        "options": {
+          "A": "within",
+          "B": "beyond",
+          "C": "during",
+          "D": "by"
+        },
+        "correct": "A",
+        "explanation": "'Within two business days' = trong vòng 2 ngày làm việc.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q25",
+        "q_num": 25,
+        "page": 46,
+        "question": "______ recycling bins now stand beside every printer, employees still throw used paper in the trash.",
+        "options": {
+          "A": "Regardless of",
+          "B": "Only if",
+          "C": "Now that",
+          "D": "Even though"
+        },
+        "correct": "D",
+        "explanation": "'Even though + S + V' = Mặc dù (Mặc dù thùng rác tái chế đặt cạnh mỗi máy in, nhân viên vẫn vứt giấy đã dùng vào sọt rác).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q26",
+        "q_num": 26,
+        "page": 46,
+        "question": "Cake orders can usually be picked up the next morning ______ they need a special decoration.",
+        "options": {
+          "A": "because",
+          "B": "whether",
+          "C": "until",
+          "D": "unless"
+        },
+        "correct": "D",
+        "explanation": "'Unless' = Trừ khi (Đơn bánh có thể lấy vào sáng hôm sau trừ khi cần trang trí đặc biệt).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q27",
+        "q_num": 27,
+        "page": 46,
+        "question": "Applicants for the summer program are ranked partly by their familiarity ______ the tools that technicians use.",
+        "options": {
+          "A": "in",
+          "B": "with",
+          "C": "for",
+          "D": "of"
+        },
+        "correct": "B",
+        "explanation": "Cụm danh từ + giới từ: 'familiarity with sth' = sự quen thuộc/am hiểu về cái gì.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q28",
+        "q_num": 28,
+        "page": 46,
+        "question": "The same-day service takes all parcels ______ refrigerated goods, which go through a partner firm.",
+        "options": {
+          "A": "between",
+          "B": "with",
+          "C": "by",
+          "D": "except"
+        },
+        "correct": "D",
+        "explanation": "'Except' = ngoại trừ (nhận mọi bưu kiện ngoại trừ hàng đông lạnh).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q29",
+        "q_num": 29,
+        "page": 46,
+        "question": "Although a second serving line has opened, most employees ______ wait at the original counter.",
+        "options": {
+          "A": "once",
+          "B": "soon",
+          "C": "still",
+          "D": "already"
+        },
+        "correct": "C",
+        "explanation": "'Still' = vẫn (mặc dù quầy phục vụ thứ hai đã mở, hầu hết nhân viên vẫn đứng đợi ở quầy cũ).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u3_q30",
+        "q_num": 30,
+        "page": 46,
+        "question": "The Northwick Orchestra will perform later this month ______ Reverbury Hall.",
+        "options": {
+          "A": "at",
+          "B": "up",
+          "C": "on",
+          "D": "of"
+        },
+        "correct": "A",
+        "explanation": "Giới từ chỉ địa điểm/tòa nhà cụ thể: 'at Reverbury Hall'.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      }
+    ],
+    "part_num": 5,
+    "part_name": "Part 5: Incomplete Sentences"
+  },
+  {
+    "unit_id": 4,
+    "title": "Unit 4: Vocabulary (Từ vựng)",
+    "description": "Các từ vựng cốt lõi thường xuất hiện trong môi trường công sở, kinh doanh và dịch vụ",
+    "total_questions": 30,
+    "page_start": 47,
+    "page_end": 50,
+    "questions": [
+      {
+        "id": "u4_q1",
+        "q_num": 1,
+        "page": 47,
+        "question": "Under the new policy, a five-cent ______ for each plastic bag is added to the shopper's bill.",
+        "options": {
+          "A": "charge",
+          "B": "profit",
+          "C": "toll",
+          "D": "discount"
+        },
+        "correct": "A",
+        "explanation": "'charge' = khoản phí (phí 5 cent cho mỗi túi nilon được tính vào hóa đơn).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q2",
+        "q_num": 2,
+        "page": 47,
+        "question": "Frozen goods are ______ moved into cold storage after the delivery truck is unloaded.",
+        "options": {
+          "A": "formerly",
+          "B": "especially",
+          "C": "promptly",
+          "D": "moderately"
+        },
+        "correct": "C",
+        "explanation": "'promptly' = nhanh chóng, ngay lập tức (hàng đông lạnh được chuyển ngay vào kho lạnh sau khi dỡ khỏi xe tải).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q3",
+        "q_num": 3,
+        "page": 47,
+        "question": "During the bridge repairs, delivery vans will be ______ onto the east road.",
+        "options": {
+          "A": "suspended",
+          "B": "loaded",
+          "C": "diverted",
+          "D": "delayed"
+        },
+        "correct": "C",
+        "explanation": "'diverted' = được chuyển hướng (các xe tải giao hàng sẽ được chuyển hướng sang đường phía đông).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q4",
+        "q_num": 4,
+        "page": 47,
+        "question": "After department heads ranked all of the proposed projects, the resulting list clearly shows the company's ______ for the coming year.",
+        "options": {
+          "A": "forecasts",
+          "B": "procedures",
+          "C": "assignments",
+          "D": "priorities"
+        },
+        "correct": "D",
+        "explanation": "'priorities' = các ưu tiên hàng đầu của công ty trong năm tới.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q5",
+        "q_num": 5,
+        "page": 47,
+        "question": "Because the course is optional, gift cards are among the ______ being offered to boost enrollment this month.",
+        "options": {
+          "A": "incentives",
+          "B": "invitations",
+          "C": "deadlines",
+          "D": "requirements"
+        },
+        "correct": "A",
+        "explanation": "'incentives' = chính sách ưu đãi/khuyến khích (thẻ quà tặng là một trong những ưu đãi khuyến khích học viên đăng ký).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q6",
+        "q_num": 6,
+        "page": 47,
+        "question": "To reduce waste, cafe staff are ______ to take unsold pastries home; doing so is entirely voluntary.",
+        "options": {
+          "A": "arranged",
+          "B": "permitted",
+          "C": "assigned",
+          "D": "accepted"
+        },
+        "correct": "B",
+        "explanation": "'permitted' = được cho phép (nhân viên được phép mang bánh chưa bán hết về nhà).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q7",
+        "q_num": 7,
+        "page": 47,
+        "question": "To avoid assigning extra staff, the language school ______ its two smallest classes into one group.",
+        "options": {
+          "A": "divided",
+          "B": "promoted",
+          "C": "canceled",
+          "D": "merged"
+        },
+        "correct": "D",
+        "explanation": "'merged' = sáp nhập, gộp lại (gộp 2 lớp nhỏ nhất thành 1 nhóm).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q8",
+        "q_num": 8,
+        "page": 47,
+        "question": "The venue's safety rules make all displays blocking emergency exits ______ to immediate removal.",
+        "options": {
+          "A": "subject",
+          "B": "similar",
+          "C": "accustomed",
+          "D": "opposed"
+        },
+        "correct": "A",
+        "explanation": "Cụm từ: 'be subject to sth' = phải chịu/phải tuân theo cái gì (có nguy cơ bị dỡ bỏ ngay lập tức).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q9",
+        "q_num": 9,
+        "page": 48,
+        "question": "With all access requirements met, the theater's side entrance is ______ accessible to wheelchair users.",
+        "options": {
+          "A": "fully",
+          "B": "rarely",
+          "C": "partially",
+          "D": "formerly"
+        },
+        "correct": "A",
+        "explanation": "'fully accessible' = hoàn toàn có thể tiếp cận được (lối vào cho người đi xe lăn).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q10",
+        "q_num": 10,
+        "page": 48,
+        "question": "Work on the new shop took longer than planned and led to its ______ opening.",
+        "options": {
+          "A": "delayed",
+          "B": "early",
+          "C": "brief",
+          "D": "sudden"
+        },
+        "correct": "A",
+        "explanation": "'delayed opening' = việc khai trương bị trì hoãn.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q11",
+        "q_num": 11,
+        "page": 48,
+        "question": "Since our shredder was discontinued, the store suggested a ______ model with the same features.",
+        "options": {
+          "A": "mandatory",
+          "B": "comparable",
+          "C": "detachable",
+          "D": "defective"
+        },
+        "correct": "B",
+        "explanation": "'comparable model' = một mẫu sản phẩm tương đương có cùng tính năng.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q12",
+        "q_num": 12,
+        "page": 48,
+        "question": "The quarterly maintenance visits ______ of a full equipment cleaning and a written report.",
+        "options": {
+          "A": "consist",
+          "B": "include",
+          "C": "compose",
+          "D": "dispose"
+        },
+        "correct": "A",
+        "explanation": "Đi với giới từ 'of': 'consist of' = bao gồm.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q13",
+        "q_num": 13,
+        "page": 48,
+        "question": "After several aprons tore within weeks, the hotel asked for a more ______ fabric.",
+        "options": {
+          "A": "durable",
+          "B": "washable",
+          "C": "attractive",
+          "D": "formal"
+        },
+        "correct": "A",
+        "explanation": "'durable' = bền, chắc (sau khi tạp dề bị rách trong vài tuần, khách sạn yêu cầu chất vải bền hơn).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q14",
+        "q_num": 14,
+        "page": 48,
+        "question": "After a breakdown, the plant ______ half its printing work to a second facility.",
+        "options": {
+          "A": "reported",
+          "B": "returned",
+          "C": "postponed",
+          "D": "diverted"
+        },
+        "correct": "D",
+        "explanation": "'diverted' = chuyển hướng công việc sang cơ sở thứ hai.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q15",
+        "q_num": 15,
+        "page": 48,
+        "question": "Requests for the same slot are reviewed ______ in the order received.",
+        "options": {
+          "A": "simultaneously",
+          "B": "repeatedly",
+          "C": "strictly",
+          "D": "formerly"
+        },
+        "correct": "C",
+        "explanation": "'strictly in the order received' = được xét duyệt một cách nghiêm ngặt theo thứ tự gửi đến.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q16",
+        "q_num": 16,
+        "page": 48,
+        "question": "Each driver's printer produces two ______ of the delivery record for the store and the office.",
+        "options": {
+          "A": "receipts",
+          "B": "notices",
+          "C": "copies",
+          "D": "folders"
+        },
+        "correct": "C",
+        "explanation": "'two copies of...' = in ra hai bản sao lưu phiếu giao hàng.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q17",
+        "q_num": 17,
+        "page": 48,
+        "question": "After reviewing the proposed names, the team could not ______ a final decision.",
+        "options": {
+          "A": "arrive",
+          "B": "reach",
+          "C": "decide",
+          "D": "select"
+        },
+        "correct": "B",
+        "explanation": "Collocation: 'reach a final decision' = đi đến quyết định cuối cùng.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q18",
+        "q_num": 18,
+        "page": 49,
+        "question": "Apartments come with basic ______, so tenants who own sofas and beds should tell the office.",
+        "options": {
+          "A": "appliances",
+          "B": "fixtures",
+          "C": "furnishings",
+          "D": "amenities"
+        },
+        "correct": "C",
+        "explanation": "'furnishings' = đồ đạc nội thất (bàn ghế, giường tủ...).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q19",
+        "q_num": 19,
+        "page": 49,
+        "question": "After the fuel-saving training, managers expect a noticeable ______ in fuel costs.",
+        "options": {
+          "A": "increase",
+          "B": "estimate",
+          "C": "reduction",
+          "D": "surplus"
+        },
+        "correct": "C",
+        "explanation": "'a noticeable reduction in fuel costs' = sự cắt giảm/giảm đáng kể chi phí nhiên liệu.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q20",
+        "q_num": 20,
+        "page": 49,
+        "question": "Since ticket sales will not cover all costs, the planning committee will ______ several local firms for sponsorship.",
+        "options": {
+          "A": "correspond",
+          "B": "appeal",
+          "C": "approach",
+          "D": "replace"
+        },
+        "correct": "C",
+        "explanation": "'approach someone for sth' = tiếp cận doanh nghiệp để xin tài trợ.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q21",
+        "q_num": 21,
+        "page": 49,
+        "question": "Employees who recommend a successful candidate receive a cash ______ after six months of service.",
+        "options": {
+          "A": "refund",
+          "B": "bonus",
+          "C": "register",
+          "D": "deposit"
+        },
+        "correct": "B",
+        "explanation": "'cash bonus' = khoản tiền thưởng bằng tiền mặt.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q22",
+        "q_num": 22,
+        "page": 49,
+        "question": "The store owner named her floor manager as her ______, who will take over when she retires.",
+        "options": {
+          "A": "colleague",
+          "B": "successor",
+          "C": "applicant",
+          "D": "inspector"
+        },
+        "correct": "B",
+        "explanation": "'successor' = người kế nhiệm (người sẽ tiếp quản khi bà ấy nghỉ hưu).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q23",
+        "q_num": 23,
+        "page": 49,
+        "question": "Shelters will be added at ______ sixty bus stops.",
+        "options": {
+          "A": "nearly",
+          "B": "frequently",
+          "C": "considerably",
+          "D": "more"
+        },
+        "correct": "A",
+        "explanation": "'at nearly sixty bus stops' = tại gần 60 điểm dừng xe buýt.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q24",
+        "q_num": 24,
+        "page": 49,
+        "question": "A large ______ of loan applications built up while the processing system was offline.",
+        "options": {
+          "A": "number",
+          "B": "inventory",
+          "C": "shortfall",
+          "D": "amount"
+        },
+        "correct": "A",
+        "explanation": "Đứng trước danh từ đếm được số nhiều 'loan applications': 'A large number of...' = một lượng lớn đơn đăng ký.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q25",
+        "q_num": 25,
+        "page": 49,
+        "question": "Because the route is fixed, the driver reaches every address ______ and can give exact delivery times.",
+        "options": {
+          "A": "narrowly",
+          "B": "punctually",
+          "C": "roughly",
+          "D": "formerly"
+        },
+        "correct": "B",
+        "explanation": "'punctually' = đúng giờ (tài xế đến từng địa chỉ đúng giờ và có thể đưa ra thời gian giao hàng chính xác).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q26",
+        "q_num": 26,
+        "page": 50,
+        "question": "Since this year's mailed booklet is heavier, extra funds were set aside for ______.",
+        "options": {
+          "A": "postage",
+          "B": "storage",
+          "C": "labeling",
+          "D": "insurance"
+        },
+        "correct": "A",
+        "explanation": "'postage' = cước phí bưu chính (sách gửi nặng hơn nên cần thêm kinh phí bưu chính).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q27",
+        "q_num": 27,
+        "page": 50,
+        "question": "Supply costs should fall ______ with the new coffee service, which costs half as much.",
+        "options": {
+          "A": "slightly",
+          "B": "briefly",
+          "C": "considerably",
+          "D": "equally"
+        },
+        "correct": "C",
+        "explanation": "'fall considerably' = giảm đáng kể (chi phí cung ứng sẽ giảm đáng kể).",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q28",
+        "q_num": 28,
+        "page": 50,
+        "question": "The committee will ______ the final passenger count with the bus company by Friday.",
+        "options": {
+          "A": "allocate",
+          "B": "notify",
+          "C": "confirm",
+          "D": "delegate"
+        },
+        "correct": "C",
+        "explanation": "'confirm sth with sb' = xác nhận số lượng hành khách cuối cùng với công ty xe buýt.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q29",
+        "q_num": 29,
+        "page": 50,
+        "question": "The contractor ______ to send a technician back on Saturday at no charge.",
+        "options": {
+          "A": "suggested",
+          "B": "permitted",
+          "C": "considered",
+          "D": "agreed"
+        },
+        "correct": "D",
+        "explanation": "'agree to do sth' = đồng ý cử kỹ thuật viên quay lại vào thứ Bảy miễn phí.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      },
+      {
+        "id": "u4_q30",
+        "q_num": 30,
+        "page": 50,
+        "question": "The purchasing office now faces a growing ______ of coffee beans after its supplier stopped deliveries.",
+        "options": {
+          "A": "demand",
+          "B": "shortage",
+          "C": "surplus",
+          "D": "quantity"
+        },
+        "correct": "B",
+        "explanation": "'growing shortage of...' = sự thiếu hụt hạt cà phê ngày càng tăng do nhà cung cấp dừng giao hàng.",
+        "part_num": 5,
+        "part_name": "Part 5: Incomplete Sentences"
+      }
+    ],
+    "part_num": 5,
+    "part_name": "Part 5: Incomplete Sentences"
+  },
+  {
+    "unit_id": 5,
+    "title": "Part 6: Text Completion (Đoạn văn điền từ - Test 1)",
+    "description": "Luyện tập dạng bài điền từ vào đoạn văn thông báo, email và bài báo ngắn (Câu 131 - 142)",
+    "total_questions": 12,
+    "page_start": 51,
+    "page_end": 54,
+    "questions": [
+      {
+        "id": "r1_p6_q131",
+        "q_num": 131,
+        "page": 51,
+        "question": "An inspection of your restaurant was conducted on 16 September by ------- of the Department of Health and Safety.",
+        "options": {
+          "A": "represents",
+          "B": "representative",
+          "C": "representatives",
+          "D": "representations"
+        },
+        "correct": "C",
+        "explanation": "Sau giới từ 'by' cần danh từ chỉ người số nhiều: 'representatives' = các đại diện của Cục Y tế & An toàn.",
+        "part_num": 6,
+        "part_name": "Part 6: Text Completion"
+      },
+      {
+        "id": "r1_p6_q132",
+        "q_num": 132,
+        "page": 51,
+        "question": "------- (132). The Department has determined that all regulations are being followed.",
+        "options": {
+          "A": "Such visits are conducted once a year.",
+          "B": "The restaurant will be closed for inspection.",
+          "C": "Regulations are posted on our Web site.",
+          "D": "The department opens at 9:00 A.M."
+        },
+        "correct": "A",
+        "explanation": "Câu phù hợp ngữ cảnh về việc thanh tra định kỳ: 'Những chuyến kiểm tra như vậy được thực hiện mỗi năm một lần'.",
+        "part_num": 6,
+        "part_name": "Part 6: Text Completion"
+      },
+      {
+        "id": "r1_p6_q133",
+        "q_num": 133,
+        "page": 51,
+        "question": "...to confirm that your business is in compliance with all local regulations and that all ------- permits are up-to-date.",
+        "options": {
+          "A": "meaningful",
+          "B": "fortunate",
+          "C": "persistent",
+          "D": "necessary"
+        },
+        "correct": "D",
+        "explanation": "'necessary permits' = các giấy phép cần thiết đều còn hiệu lực.",
+        "part_num": 6,
+        "part_name": "Part 6: Text Completion"
+      },
+      {
+        "id": "r1_p6_q134",
+        "q_num": 134,
+        "page": 51,
+        "question": "Therefore, no further action is required on your part -------.",
+        "options": {
+          "A": "potentially",
+          "B": "satisfactorily",
+          "C": "inconsistently",
+          "D": "temporarily"
+        },
+        "correct": "B",
+        "explanation": "'satisfactorily' = một cách thỏa đáng/đạt yêu cầu.",
+        "part_num": 6,
+        "part_name": "Part 6: Text Completion"
+      },
+      {
+        "id": "r1_p6_q135",
+        "q_num": 135,
+        "page": 52,
+        "question": "Questions 135 to 138: Premium Thai Candles order notification.",
+        "options": {
+          "A": "delay",
+          "B": "delayed",
+          "C": "delaying",
+          "D": "delays"
+        },
+        "correct": "D",
+        "explanation": "Danh từ số nhiều hoặc động từ phù hợp ngữ cảnh.",
+        "part_num": 6,
+        "part_name": "Part 6: Text Completion"
+      },
+      {
+        "id": "r1_p6_q136",
+        "q_num": 136,
+        "page": 52,
+        "question": "Questions 135 to 138: Sentence completion.",
+        "options": {
+          "A": "careful",
+          "B": "carefully",
+          "C": "caring",
+          "D": "care"
+        },
+        "correct": "B",
+        "explanation": "Trạng từ 'carefully' bổ nghĩa cho hành động kiểm tra/đóng gói.",
+        "part_num": 6,
+        "part_name": "Part 6: Text Completion"
+      },
+      {
+        "id": "r1_p6_q137",
+        "q_num": 137,
+        "page": 52,
+        "question": "Questions 135 to 138: Contextual sentence.",
+        "options": {
+          "A": "Your order will be shipped today.",
+          "B": "We are out of stock.",
+          "C": "Please call our manager.",
+          "D": "Payments are non-refundable."
+        },
+        "correct": "A",
+        "explanation": "Thông báo trạng thái đơn hàng: 'Đơn hàng của bạn sẽ được gửi đi hôm nay'.",
+        "part_num": 6,
+        "part_name": "Part 6: Text Completion"
+      },
+      {
+        "id": "r1_p6_q138",
+        "q_num": 138,
+        "page": 52,
+        "question": "Questions 135 to 138: Conjunction / prepositions.",
+        "options": {
+          "A": "since",
+          "B": "unless",
+          "C": "as soon as",
+          "D": "although"
+        },
+        "correct": "C",
+        "explanation": "'as soon as' = ngay khi.",
+        "part_num": 6,
+        "part_name": "Part 6: Text Completion"
+      },
+      {
+        "id": "r1_p6_q139",
+        "q_num": 139,
+        "page": 53,
+        "question": "For months, Yi Zhang, owner of Zhang Office Supplies, had been searching for a way to increase ------- (139).",
+        "options": {
+          "A": "production",
+          "B": "capacity",
+          "C": "sales",
+          "D": "wages"
+        },
+        "correct": "C",
+        "explanation": "'increase sales' = tăng doanh số bán hàng.",
+        "part_num": 6,
+        "part_name": "Part 6: Text Completion"
+      },
+      {
+        "id": "r1_p6_q140",
+        "q_num": 140,
+        "page": 53,
+        "question": "\"When I called Hsing Market Research I was really intrigued as the method was presented to me. The representative I spoke with convinced me to give ------- a try.\"",
+        "options": {
+          "A": "anyone",
+          "B": "it",
+          "C": "mine",
+          "D": "those"
+        },
+        "correct": "B",
+        "explanation": "Thành ngữ: 'give it a try' = thử nghiệm điều đó.",
+        "part_num": 6,
+        "part_name": "Part 6: Text Completion"
+      },
+      {
+        "id": "r1_p6_q141",
+        "q_num": 141,
+        "page": 53,
+        "question": "Mr. Zhang learned that VOC uses market research as an aid to designing targeted advertisements. Using the method, he first determined ------- what potential customers are concerned about.",
+        "options": {
+          "A": "exactly",
+          "B": "exact",
+          "C": "exacting",
+          "D": "exactness"
+        },
+        "correct": "A",
+        "explanation": "Trạng từ 'exactly' bổ nghĩa cho mệnh đề nghi vấn 'what potential customers are concerned about'.",
+        "part_num": 6,
+        "part_name": "Part 6: Text Completion"
+      },
+      {
+        "id": "r1_p6_q142",
+        "q_num": 142,
+        "page": 53,
+        "question": "\"Thanks to VOC,\" he says, smiling, \"my customer base has expanded like never before.\" ------- (142).",
+        "options": {
+          "A": "He has been in business for eleven years.",
+          "B": "He also used them in direct e-mail campaigns.",
+          "C": "He also owns a local supermarket.",
+          "D": "He plans to move to a smaller building."
+        },
+        "correct": "B",
+        "explanation": "'He also used them in direct e-mail campaigns' = Ông ấy cũng áp dụng chúng vào các chiến dịch tiếp thị qua email trực tiếp.",
+        "part_num": 6,
+        "part_name": "Part 6: Text Completion"
+      }
+    ],
+    "part_num": 6,
+    "part_name": "Part 6: Text Completion"
+  }
+]
